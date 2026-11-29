@@ -186,52 +186,6 @@
                     }
                 },
                 {
-                    "id": 4,
-                    "img": "images/pictures/ezhomes.png",
-                    "faIcon": "",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2024, "month": 1},
-                    "dateEnd": {"year": 2024, "month": 2},
-                    "locales": {
-                        "en": {
-                            "title": "{{WordPress}} Developer — Freelance",
-                            "province": "",
-                            "country": "Remote (Canada)",
-                            "institution": "EzHomes",
-                            "text": "Developed a [[professional WordPress website]] for a Canadian construction company, with theme customization, plugin integration and responsive design across all devices.",
-                            "list": [
-                                "Development of a professional WordPress site for a Canadian construction company",
-                                "Theme customization, plugin integration and responsive design across all devices"
-                            ],
-                            "tags": ["WordPress", "PHP", "CSS3", "Responsive Design", "Plugins"]
-                        },
-                        "fr": {
-                            "title": "Développeuse {{WordPress}} — Freelance",
-                            "province": "",
-                            "country": "Télétravail (Canada)",
-                            "institution": "EzHomes",
-                            "text": "Développement d'un [[site WordPress professionnel]] pour une société de construction canadienne, avec personnalisation du thème, intégration de plugins et design responsive sur tous les appareils.",
-                            "list": [
-                                "Développement d'un site WordPress professionnel pour une société de construction canadienne",
-                                "Personnalisation du thème, intégration de plugins et design responsive sur tous les appareils"
-                            ],
-                            "tags": ["WordPress", "PHP", "CSS3", "Responsive Design", "Plugins"]
-                        },
-                        "es": {
-                            "title": "Desarrolladora {{WordPress}} — Freelance",
-                            "province": "",
-                            "country": "Teletrabajo (Canadá)",
-                            "institution": "EzHomes",
-                            "text": "Desarrollo de un [[sitio WordPress profesional]] para una empresa de construcción canadiense, con personalización del tema, integración de plugins y diseño responsive en todos los dispositivos.",
-                            "list": [
-                                "Desarrollo de un sitio WordPress profesional para una empresa de construcción canadiense",
-                                "Personalización del tema, integración de plugins y diseño responsive en todos los dispositivos"
-                            ],
-                            "tags": ["WordPress", "PHP", "CSS3", "Responsive Design", "Plugins"]
-                        }
-                    }
-                },
-                {
                     "id": 5,
                     "img": "images/pictures/frigotechnique.png",
                     "faIcon": "",
@@ -393,7 +347,62 @@
         }
     }
 }
-
+,
+{
+    "id": 8,
+    "img": "images/pictures/traddynamics.png",
+    "faIcon": "",
+    "faIconColors": {"bg": "", "fill": ""},
+    "dateStart": {"year": 2026, "month": 11},
+    "dateEnd": {"year": 2026, "month": 11},
+    "locales": {
+        "en": {
+            "title": "{{WordPress}} Developer — Freelance",
+            "province": "Tunis",
+            "country": "Tunisia",
+            "institution": "Trade Dynamics",
+            "text": "Completed the [[full redesign]] of traddynamics.com, a B2B import-export website, with a new professional theme, product catalog, multilingual setup and SEO optimization.",
+            "list": [
+                "Full redesign of the WordPress site (traddynamics.com) with a new theme and custom CSS/PHP adjustments",
+                "Product catalog with category filters, quote-request buttons and wishlist, tailored to a B2B model",
+                "Multilingual setup (FR/EN/AR/DE) with a discreet language switcher",
+                "Contact and quote forms, SMTP email configuration and SEO optimization of key pages",
+                "Staging environment, FTP deployment and database migration to production on OVHcloud"
+            ],
+            "tags": ["WordPress", "CRM", "PHP", "CSS3", "Multilingual", "SEO", "B2B", "OVHcloud"]
+        },
+        "fr": {
+            "title": "Développeuse {{WordPress}} — Freelance",
+            "province": "Tunis",
+            "country": "Tunisie",
+            "institution": "Trade Dynamics",
+            "text": "Réalisation de la [[refonte complète]] du site traddynamics.com, un site B2B d'import-export, avec un nouveau thème professionnel, un catalogue produits, un système multilingue et une optimisation SEO.",
+            "list": [
+                "Refonte complète du site WordPress (traddynamics.com) avec un nouveau thème et des ajustements CSS/PHP personnalisés",
+                "Catalogue produits avec filtres par catégorie, boutons de demande de devis et liste de favoris, adaptés à un modèle B2B",
+                "Mise en place du multilingue (FR/EN/AR/DE) avec un sélecteur de langue discret",
+                "Formulaires de contact et de devis, configuration de l'envoi d'e-mails SMTP et optimisation SEO des pages clés",
+                "Environnement de test, déploiement par FTP et migration de la base de données vers la production sur OVHcloud"
+            ],
+            "tags": ["WordPress", "CRM", "PHP", "CSS3", "Multilingue", "SEO", "B2B", "OVHcloud"]
+        },
+        "es": {
+            "title": "Desarrolladora {{WordPress}} — Freelance",
+            "province": "Túnez",
+            "country": "Túnez",
+            "institution": "Trade Dynamics",
+            "text": "Realización de la [[renovación completa]] del sitio traddynamics.com, un sitio B2B de importación-exportación, con un nuevo tema profesional, catálogo de productos, sistema multilingüe y optimización SEO.",
+            "list": [
+                "Renovación completa del sitio WordPress (traddynamics.com) con un nuevo tema y ajustes CSS/PHP personalizados",
+                "Catálogo de productos con filtros por categoría, botones de solicitud de presupuesto y lista de favoritos, adaptados a un modelo B2B",
+                "Configuración multilingüe (FR/EN/AR/DE) con un selector de idioma discreto",
+                "Formularios de contacto y presupuesto, configuración de correo SMTP y optimización SEO de las páginas clave",
+                "Entorno de pruebas, despliegue por FTP y migración de la base de datos a producción en OVHcloud"
+            ],
+            "tags": ["WordPress", "CRM", "PHP", "CSS3", "Multilingüe", "SEO", "B2B", "OVHcloud"]
+        }
+    }
+}
             ]
         }
     ]
